@@ -1,11 +1,12 @@
 {
   "name": "web-monitor",
-  "version": "1.0.0",
+  "private": true,
   "description": "",
-  "main": "index.js",
+  "type": "module",
   "scripts": {
     "prepare": "husky",
-    "build": "tsdown"
+    "build": "tsdown",
+    "commit": "commit"
   },
   "lint-staged": {
     "**/*.{ts,tsx,json}": [
@@ -21,8 +22,10 @@
   "license": "ISC",
   "packageManager": "pnpm@10.13.1",
   "devDependencies": {
+    "@changesets/cli": "^2.29.5",
     "@commitlint/cli": "^19.8.1",
     "@commitlint/config-conventional": "^19.8.1",
+    "@commitlint/prompt-cli": "^19.8.1",
     "@eslint/js": "^9.33.0",
     "@types/node": "^24.3.0",
     "eslint": "^9.33.0",
@@ -35,8 +38,5 @@
     "tsdown": "catalog:dev",
     "typescript": "catalog:dev",
     "typescript-eslint": "^8.39.1"
-  },
-  "dependencies": {
-    "@changesets/cli": "^2.29.5"
   }
 }
