@@ -1,11 +1,12 @@
 {
-  "name": "web-monitor",
+  "name": "pnpm-monorepo-demo",
   "private": true,
-  "description": "",
+  "description": "pnpm-monorepo-demo",
   "type": "module",
   "scripts": {
     "prepare": "husky",
     "build": "tsdown",
+    "dev": "tsdown --watch",
     "commit": "commit"
   },
   "lint-staged": {
@@ -14,29 +15,24 @@
       "eslint --fix"
     ]
   },
-  "keywords": [
-    "monitor",
-    "web-monitor"
-  ],
-  "author": "zhengfayue",
-  "license": "ISC",
   "packageManager": "pnpm@10.13.1",
   "devDependencies": {
-    "@changesets/cli": "^2.29.5",
-    "@commitlint/cli": "^19.8.1",
-    "@commitlint/config-conventional": "^19.8.1",
-    "@commitlint/prompt-cli": "^19.8.1",
-    "@eslint/js": "^9.33.0",
-    "@types/node": "^24.3.0",
-    "eslint": "^9.33.0",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-prettier": "^5.5.4",
-    "globals": "^16.3.0",
-    "husky": "^9.1.7",
-    "lint-staged": "^16.1.5",
-    "prettier": "^3.6.2",
-    "tsdown": "catalog:dev",
-    "typescript": "catalog:dev",
-    "typescript-eslint": "^8.39.1"
+    "@changesets/cli": "catalog:release",
+    "@commitlint/cli": "catalog:lint",
+    "@commitlint/config-conventional": "catalog:lint",
+    "@commitlint/prompt-cli": "catalog:lint",
+    "@eslint/js": "catalog:lint",
+    "@types/node": "catalog:type",
+    "eslint": "catalog:lint",
+    "eslint-config-prettier": "catalog:lint",
+    "eslint-plugin-prettier": "catalog:lint",
+    "globals": "catalog:lint",
+    "husky": "catalog:lint",
+    "lint-staged": "catalog:lint",
+    "prettier": "catalog:lint",
+    "tsdown": "catalog:build",
+    "turbo": "catalog:build",
+    "typescript": "catalog:lint",
+    "typescript-eslint": "catalog:lint"
   }
 }

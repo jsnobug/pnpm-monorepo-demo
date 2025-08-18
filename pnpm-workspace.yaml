@@ -1,6 +1,28 @@
 packages:
   - packages/*
 catalogs:
-  dev:
-    tsdown: '^0.14.1'
-    typescript: '^5.9.2'
+  # 构建
+  build:
+    'tsdown': '^0.14.1'
+    'turbo': '^2.5.6'
+  # 发布
+  release:
+    '@changesets/cli': '^2.29.5'
+  # 规范
+  lint:
+    '@commitlint/cli': '^19.8.1'
+    '@commitlint/config-conventional': '^19.8.1'
+    '@commitlint/prompt-cli': '^19.8.1'
+    '@eslint/js': '^9.33.0'
+    'eslint': '^9.33.0'
+    'eslint-config-prettier': '^10.1.8'
+    'eslint-plugin-prettier': '^5.5.4'
+    'globals': '^16.3.0'
+    'husky': '^9.1.7'
+    'lint-staged': '^16.1.5'
+    'prettier': '^3.6.2'
+    'typescript': '^5.9.2'
+    'typescript-eslint': '^8.39.1'
+  # 类型
+  type:
+    '@types/node': '^24.3.0'

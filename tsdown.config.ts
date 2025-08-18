@@ -17,8 +17,8 @@ function outPut(pkgPath: string) {
     treeshake: true,
     minify: true,
     outDir: `./packages/${pkgPath}/dist`,
-    globalName: 'webMonitor',
+    globalName: 'webDemo',
   };
 }
-const conifg = packageFiles.map((pkgPath: string) => outPut(pkgPath));
-export default defineConfig(conifg);
+const config = packageFiles.map((pkgPath: string) => outPut(pkgPath));
+export default defineConfig(config);
